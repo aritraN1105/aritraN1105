@@ -60,9 +60,8 @@ I enjoy solving problems, building projects and continuously learning new techno
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aritraN1105)
 
-https://www.linkedin.com/in/aritra-dutta-0b6759320/
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/aritra-dutta-0b6759320/))
 
 **aritraN1105/aritraN1105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
